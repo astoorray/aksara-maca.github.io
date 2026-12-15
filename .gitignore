@@ -1,0 +1,27 @@
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+/config/config.local.php
+
+# Install dependencies from composer.lock
+/vendor/
+
+# Local project archives
+*.zip
+
+# Uploaded content can include personal data or copyrighted documents.
+# Transfer approved public covers and journal files to the host separately.
+/uploads/*
+!/uploads/.gitkeep
+!/uploads/covers/
+/uploads/covers/*
+!/uploads/covers/.htaccess
+!/uploads/journals/
+/uploads/journals/*
+!/uploads/journals/.htaccess
+
+# Legacy database dumps can contain account credentials and personal records.
+/database/aksara_maca.sql
+/database/aksara_maca_lengkap.sql
+/database/*backup*.sql
